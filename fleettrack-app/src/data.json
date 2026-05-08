@@ -1,0 +1,82 @@
+[
+  {
+    "id": 1,
+    "nombre": "Flota Urbana Norte",
+    "ciudad": "Bogotá",
+    "buses": 45,
+    "estado": "Activa",
+    "imagen": "https://images.unsplash.com/photo-1544620347-c4fd4a3d5957?w=400",
+    "servicios": ["Ruta urbana", "Ruta nocturna", "Servicio express", "Ruta escolar"],
+    "descripcion": "Flota principal que cubre el norte de Bogotá con rutas integradas al sistema TransMilenio."
+  },
+  {
+    "id": 2,
+    "nombre": "Flota Intermunicipal Café",
+    "ciudad": "Manizales",
+    "buses": 20,
+    "estado": "Activa",
+    "imagen": "https://images.unsplash.com/photo-1570125909232-eb263c188f7e?w=400",
+    "servicios": ["Ruta intermunicipal", "Servicio turístico", "Ruta nocturna"],
+    "descripcion": "Conecta los municipios del Eje Cafetero con salidas cada 30 minutos."
+  },
+  {
+    "id": 3,
+    "nombre": "Flota Sur Valle",
+    "ciudad": "Cali",
+    "buses": 30,
+    "estado": "Mantenimiento",
+    "imagen": "https://images.unsplash.com/photo-1464219789935-c2d9d9aba644?w=400",
+    "servicios": ["Ruta urbana", "Ruta escolar"],
+    "descripcion": "En proceso de revisión técnica de frenos y sistemas de seguridad."
+  },
+  {
+    "id": 4,
+    "nombre": "Flota Caribe Express",
+    "ciudad": "Barranquilla",
+    "buses": 55,
+    "estado": "Activa",
+    "imagen": "https://images.unsplash.com/photo-1591768793355-74d04bb6608f?w=400",
+    "servicios": ["Ruta express", "Ruta aeropuerto", "Servicio corporativo", "Ruta nocturna"],
+    "descripcion": "Flota moderna con buses de última generación y aire acondicionado."
+  },
+  {
+    "id": 5,
+    "nombre": "Flota Andina",
+    "ciudad": "Medellín",
+    "buses": 38,
+    "estado": "Suspendida",
+    "imagen": "https://images.unsplash.com/photo-1558618666-fcd25c85cd64?w=400",
+    "servicios": ["Ruta urbana", "Ruta nocturna"],
+    "descripcion": "Suspendida temporalmente por restructuración de rutas del metro."
+  },
+  {
+    "id": 6,
+    "nombre": "Flota Pacífico",
+    "ciudad": "Buenaventura",
+    "buses": 15,
+    "estado": "Activa",
+    "imagen": "https://images.unsplash.com/photo-1544620347-c4fd4a3d5957?w=400",
+    "servicios": ["Ruta portuaria", "Servicio corporativo"],
+    "descripcion": "Especializada en transporte de personal del puerto y zonas industriales."
+  },
+  {
+    "id": 7,
+    "nombre": "Flota Nariño",
+    "ciudad": "Pasto",
+    "buses": 22,
+    "estado": "Mantenimiento",
+    "imagen": "https://images.unsplash.com/photo-1570125909232-eb263c188f7e?w=400",
+    "servicios": ["Ruta urbana", "Ruta escolar", "Ruta intermunicipal"],
+    "descripcion": "Revisión de motores y actualización de GPS en toda la flota."
+  },
+  {
+    "id": 8,
+    "nombre": "Flota Santander",
+    "ciudad": "Bucaramanga",
+    "buses": 40,
+    "estado": "Activa",
+    "imagen": "https://images.unsplash.com/photo-1464219789935-c2d9d9aba644?w=400",
+    "servicios": ["Ruta urbana", "Servicio express", "Ruta nocturna", "Servicio corporativo"],
+    "descripcion": "Cubre las principales avenidas de Bucaramanga con frecuencia de 10 minutos."
+  }
+]
